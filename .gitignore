@@ -1,10 +1,19 @@
+# dependencies
 node_modules/
+
+# Build folders
 android/app/build/
+android/build/
 android/.gradle/
 .gradle/
+android/app/reports/
 ios/build/
 ios/Pods/
+
+# Firebase
 google-services.json
+
+# Other
 *.keystore
 *.jks
 .env
