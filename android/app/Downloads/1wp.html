@@ -1,0 +1,22 @@
+<html>
+<head>
+<title>Count Form Elememts</title>
+<script type="text/javascript">
+function CountFormElements()
+{
+alert("The number of form elements are"+document.myForm.length);
+}
+</script>
+</head>
+<body>
+<form name="myForm">
+Name:<input type="text"/><br/><br/>
+Password:<input type="password"/><br/><br/>
+Address:<textarea id="emailBody" cols="60" rows="10"></textarea><br/><br/>
+sex:<input type="radio"name="gender"/>male
+<input type="radio" name="gender"/>Female<br/><br/>
+Newsletter<input type="checkbox" checked="checked"/><br/><br/>
+<input type="button" value="send Message"  Onclick="CountFormElements()"/>
+</form>
+</body>
+</html>

@@ -1,0 +1,67 @@
+{
+  "buildFiles": [
+    "D:\\TodoApp\\node_modules\\@react-native-async-storage\\async-storage\\android\\build\\generated\\source\\codegen\\jni\\CMakeLists.txt",
+    "D:\\TodoApp\\node_modules\\@react-native-community\\datetimepicker\\android\\build\\generated\\source\\codegen\\jni\\CMakeLists.txt",
+    "D:\\TodoApp\\node_modules\\react-native-safe-area-context\\android\\src\\main\\jni\\CMakeLists.txt",
+    "D:\\TodoApp\\node_modules\\react-native-screens\\android\\src\\main\\jni\\CMakeLists.txt",
+    "D:\\TodoApp\\node_modules\\react-native\\ReactAndroid\\cmake-utils\\default-app-setup\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\CHANDRAKALA\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "D:\\TodoApp\\android\\app\\.cxx\\Debug\\46u4n5i7\\arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\CHANDRAKALA\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "D:\\TodoApp\\android\\app\\.cxx\\Debug\\46u4n5i7\\arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "react_codegen_safeareacontext::@7984cd80db47aa7b952a": {
+      "artifactName": "react_codegen_safeareacontext",
+      "abi": "arm64-v8a",
+      "output": "D:\\TodoApp\\android\\app\\build\\intermediates\\cxx\\Debug\\46u4n5i7\\obj\\arm64-v8a\\libreact_codegen_safeareacontext.so",
+      "runtimeFiles": [
+        "C:\\Users\\CHANDRAKALA\\.gradle\\caches\\9.0.0\\transforms\\cbdb5ebe68f88c6ca5f241edc07a1207\\transformed\\fbjni-0.7.0\\prefab\\modules\\fbjni\\libs\\android.arm64-v8a\\libfbjni.so",
+        "C:\\Users\\CHANDRAKALA\\.gradle\\caches\\9.0.0\\transforms\\e12b1b03cdef584b6fb8f9410f8271bc\\transformed\\react-android-0.83.1-debug\\prefab\\modules\\jsi\\libs\\android.arm64-v8a\\libjsi.so",
+        "C:\\Users\\CHANDRAKALA\\.gradle\\caches\\9.0.0\\transforms\\e12b1b03cdef584b6fb8f9410f8271bc\\transformed\\react-android-0.83.1-debug\\prefab\\modules\\reactnative\\libs\\android.arm64-v8a\\libreactnative.so"
+      ]
+    },
+    "react_codegen_rnscreens::@25bcbd507e98d3a854ad": {
+      "artifactName": "react_codegen_rnscreens",
+      "abi": "arm64-v8a",
+      "output": "D:\\TodoApp\\android\\app\\build\\intermediates\\cxx\\Debug\\46u4n5i7\\obj\\arm64-v8a\\libreact_codegen_rnscreens.so",
+      "runtimeFiles": [
+        "C:\\Users\\CHANDRAKALA\\.gradle\\caches\\9.0.0\\transforms\\e12b1b03cdef584b6fb8f9410f8271bc\\transformed\\react-android-0.83.1-debug\\prefab\\modules\\reactnative\\libs\\android.arm64-v8a\\libreactnative.so",
+        "C:\\Users\\CHANDRAKALA\\.gradle\\caches\\9.0.0\\transforms\\e12b1b03cdef584b6fb8f9410f8271bc\\transformed\\react-android-0.83.1-debug\\prefab\\modules\\jsi\\libs\\android.arm64-v8a\\libjsi.so",
+        "C:\\Users\\CHANDRAKALA\\.gradle\\caches\\9.0.0\\transforms\\cbdb5ebe68f88c6ca5f241edc07a1207\\transformed\\fbjni-0.7.0\\prefab\\modules\\fbjni\\libs\\android.arm64-v8a\\libfbjni.so"
+      ]
+    },
+    "react_codegen_RNDateTimePickerCGen::@59b70ddc31ba2f8ef1d2": {
+      "artifactName": "react_codegen_RNDateTimePickerCGen",
+      "abi": "arm64-v8a",
+      "runtimeFiles": []
+    },
+    "appmodules::@6890427a1f51a3e7e1df": {
+      "artifactName": "appmodules",
+      "abi": "arm64-v8a",
+      "output": "D:\\TodoApp\\android\\app\\build\\intermediates\\cxx\\Debug\\46u4n5i7\\obj\\arm64-v8a\\libappmodules.so",
+      "runtimeFiles": [
+        "D:\\TodoApp\\android\\app\\build\\intermediates\\cxx\\Debug\\46u4n5i7\\obj\\arm64-v8a\\libreact_codegen_safeareacontext.so",
+        "D:\\TodoApp\\android\\app\\build\\intermediates\\cxx\\Debug\\46u4n5i7\\obj\\arm64-v8a\\libreact_codegen_rnscreens.so",
+        "C:\\Users\\CHANDRAKALA\\.gradle\\caches\\9.0.0\\transforms\\cbdb5ebe68f88c6ca5f241edc07a1207\\transformed\\fbjni-0.7.0\\prefab\\modules\\fbjni\\libs\\android.arm64-v8a\\libfbjni.so",
+        "C:\\Users\\CHANDRAKALA\\.gradle\\caches\\9.0.0\\transforms\\e12b1b03cdef584b6fb8f9410f8271bc\\transformed\\react-android-0.83.1-debug\\prefab\\modules\\jsi\\libs\\android.arm64-v8a\\libjsi.so",
+        "C:\\Users\\CHANDRAKALA\\.gradle\\caches\\9.0.0\\transforms\\e12b1b03cdef584b6fb8f9410f8271bc\\transformed\\react-android-0.83.1-debug\\prefab\\modules\\reactnative\\libs\\android.arm64-v8a\\libreactnative.so"
+      ]
+    },
+    "react_codegen_rnasyncstorage::@1596841e19ec5b9eeffe": {
+      "artifactName": "react_codegen_rnasyncstorage",
+      "abi": "arm64-v8a",
+      "runtimeFiles": []
+    }
+  }
+}

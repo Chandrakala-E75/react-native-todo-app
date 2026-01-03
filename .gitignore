@@ -1,0 +1,10 @@
+node_modules/
+android/app/build/
+android/.gradle/
+.gradle/
+ios/build/
+ios/Pods/
+google-services.json
+*.keystore
+*.jks
+.env
