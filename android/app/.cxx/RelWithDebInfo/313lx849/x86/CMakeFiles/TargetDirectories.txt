@@ -1,0 +1,15 @@
+D:/TodoApp/android/app/.cxx/RelWithDebInfo/313lx849/x86/CMakeFiles/appmodules.dir
+D:/TodoApp/android/app/.cxx/RelWithDebInfo/313lx849/x86/CMakeFiles/edit_cache.dir
+D:/TodoApp/android/app/.cxx/RelWithDebInfo/313lx849/x86/CMakeFiles/rebuild_cache.dir
+D:/TodoApp/android/app/.cxx/RelWithDebInfo/313lx849/x86/rnasyncstorage_autolinked_build/CMakeFiles/react_codegen_rnasyncstorage.dir
+D:/TodoApp/android/app/.cxx/RelWithDebInfo/313lx849/x86/rnasyncstorage_autolinked_build/CMakeFiles/edit_cache.dir
+D:/TodoApp/android/app/.cxx/RelWithDebInfo/313lx849/x86/rnasyncstorage_autolinked_build/CMakeFiles/rebuild_cache.dir
+D:/TodoApp/android/app/.cxx/RelWithDebInfo/313lx849/x86/RNDateTimePickerCGen_autolinked_build/CMakeFiles/react_codegen_RNDateTimePickerCGen.dir
+D:/TodoApp/android/app/.cxx/RelWithDebInfo/313lx849/x86/RNDateTimePickerCGen_autolinked_build/CMakeFiles/edit_cache.dir
+D:/TodoApp/android/app/.cxx/RelWithDebInfo/313lx849/x86/RNDateTimePickerCGen_autolinked_build/CMakeFiles/rebuild_cache.dir
+D:/TodoApp/android/app/.cxx/RelWithDebInfo/313lx849/x86/safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir
+D:/TodoApp/android/app/.cxx/RelWithDebInfo/313lx849/x86/safeareacontext_autolinked_build/CMakeFiles/edit_cache.dir
+D:/TodoApp/android/app/.cxx/RelWithDebInfo/313lx849/x86/safeareacontext_autolinked_build/CMakeFiles/rebuild_cache.dir
+D:/TodoApp/android/app/.cxx/RelWithDebInfo/313lx849/x86/rnscreens_autolinked_build/CMakeFiles/react_codegen_rnscreens.dir
+D:/TodoApp/android/app/.cxx/RelWithDebInfo/313lx849/x86/rnscreens_autolinked_build/CMakeFiles/edit_cache.dir
+D:/TodoApp/android/app/.cxx/RelWithDebInfo/313lx849/x86/rnscreens_autolinked_build/CMakeFiles/rebuild_cache.dir
